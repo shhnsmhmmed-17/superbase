@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  --color-rose-200: #fecdd3;
+  --color-rose-900: #881337;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-100 text-slate-900 font-sans antialiased selection:bg-rose-200 selection:text-rose-900;
+  }
+}
